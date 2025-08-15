@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Guess</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Code Guess Oyunu</h1>
+        <div class="controls">
+            <label for="language-filter">Dil:</label>
+            <select id="language-filter">
+                <option value="all">Tümü</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+                <option value="sql">SQL</option>
+            </select>
+
+            <label for="difficulty-filter">Zorluk:</label>
+            <select id="difficulty-filter">
+                <option value="all">Tümü</option>
+                <option value="easy">Kolay</option>
+                <option value="medium">Orta</option>
+                <option value="hard">Zor</option>
+            </select>
+        </div>
+        <div id="score" class="score">Skor: 0</div>
+        <div class="question-container">
+            <pre><code id="code-snippet" class="language-javascript"></code></pre>
+            <input type="text" id="answer-input" placeholder="Eksik kısmı tamamla...">
+            <button id="check-button">Kontrol Et</button>
+            <button id="next-button" class="hidden">Sonraki</button>
+            <button id="hint-button">İpucu</button>
+        </div>
+        <div id="hint-display" class="hint-display hidden"></div>
+        <div id="feedback" class="feedback"></div>
+        <button id="restart-button" class="hidden">Tekrar Oyna</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
